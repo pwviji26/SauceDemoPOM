@@ -1,0 +1,24 @@
+{
+  "baseUrl": "https://www.saucedemo.com",
+  "users": {
+    "standard": {
+      "username": "standard_user",
+      "password": "secret_sauce"
+    },
+    "locked": {
+      "username": "locked_out_user",
+      "password": "secret_sauce",
+      "errorMessage": "Epic sadface: Sorry, this user has been locked out."
+    }
+  },
+  "products": [
+    { "name": "Sauce Labs Backpack" },
+    { "name": "Sauce Labs Bike Light" },
+    { "name": "Sauce Labs Bolt T-Shirt" }
+  ],
+  "checkout": {
+    "firstName": "Test",
+    "lastName": "User",
+    "postalCode": "12345"
+  }
+}
